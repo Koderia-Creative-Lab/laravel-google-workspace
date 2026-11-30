@@ -1,0 +1,54 @@
+{
+    "name": "koderia-creative-lab/laravel-google-workspace",
+    "description": "A modern Laravel wrapper around google/apiclient for Google Workspace Admin Directory, Classroom, Calendar/Meet, and Drive.",
+    "keywords": [
+        "laravel",
+        "google-workspace",
+        "google-directory",
+        "google-classroom",
+        "google-calendar",
+        "google-meet",
+        "admin-sdk"
+    ],
+    "homepage": "https://github.com/Koderia-Creative-Lab/laravel-google-workspace",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Koderia Creative Lab",
+            "email": "iconcept573@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "google/apiclient": "^2.15",
+        "illuminate/support": "^9.0|^10.0|^11.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5|^10.0",
+        "orchestra/testbench": "^7.0|^8.0|^9.0",
+        "mockery/mockery": "^1.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Koderia\\GoogleWorkspace\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Koderia\\GoogleWorkspace\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Koderia\\GoogleWorkspace\\GoogleWorkspaceServiceProvider"
+            ],
+            "aliases": {
+                "GoogleWorkspace": "Koderia\\GoogleWorkspace\\Facades\\GoogleWorkspace"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
